@@ -124,14 +124,14 @@ def main(config) -> None:
         p.daemon = True
         p.start()
 
-    # Ждем, пока последний процесс завершится
+    
     processes[-1].join()
 
 
 if __name__ == "__main__":
     ts = time()
 
-    # Проверяем и устанавливаем переменные окружения если их нет
+    
     check_and_set_env_var("VIDEO_SRC", "test_videos/test_video.mp4")
     check_and_set_env_var("ROADS_JSON", "configs/entry_exit_lanes.json")
     check_and_set_env_var("TOPIC_NAME", "statistics_1")
